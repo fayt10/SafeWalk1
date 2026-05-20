@@ -1,0 +1,1115 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:2:1-82:12
+INJECTED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:2:1-82:12
+INJECTED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:2:1-82:12
+INJECTED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:2:1-82:12
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\be0c62982b4683289c67557c8ce8226c\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0e6f09d7e800257f6dfc1d8067568e35\transformed\constraintlayout-2.2.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d495068e0260a2a91296677573859205\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\561063d8b21386d08b28f197a2f6ecff\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c748b32cfdbbf63b3dfb674653d187c8\transformed\play-services-location-21.3.0\AndroidManifest.xml:2:1-8:12
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f1f4b81e533fbdea8777e4e9dc753e29\transformed\play-services-maps-19.0.0\AndroidManifest.xml:17:1-44:12
+MERGED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\621506cdbe681c580e0ae4b117ce5c20\transformed\play-services-base-18.3.0\AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:17:1-75:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\06c6e6a00e373d0dd4fe160cddf41016\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.firebase:firebase-firestore:26.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e4d876dbb003d53265b3eba32668bf44\transformed\firebase-firestore-26.0.0\AndroidManifest.xml:2:1-26:12
+MERGED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:17:1-66:12
+MERGED from [com.google.firebase:firebase-analytics:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\027eeda65600e158f659fa2e1854b8b3\transformed\firebase-analytics-23.0.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:17:1-39:12
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\393bea4b8ec1e7af96a8ffc4b398d319\transformed\credentials-1.2.0-rc01\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:17:1-44:12
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3249bb8cf1c8885c2ceee8951b6d83cc\transformed\play-services-auth-20.7.0\AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\fe873500c8a07c722891021fdff66d39\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\115f1c7d5584cb37c166a04ec7a2dd8d\transformed\recaptcha-18.6.1\AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e5fd907266f53559ab869fcb55f370c9\transformed\integrity-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\60b47e64e038a5c4917293305e2282a8\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:15:1-25:12
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0256cd0040a91f9f3510125b94f44a9d\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-installations:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ae5dadd8af5d24dbb9b125f3b6a3ead3\transformed\firebase-installations-19.0.0\AndroidManifest.xml:2:1-24:12
+MERGED from [com.google.firebase:firebase-common:22.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c40b8c7d3d6a43cb4097e2781eb1298b\transformed\firebase-common-22.0.0\AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2c03f57b66209cabef52aa970cafdae6\transformed\firebase-iid-interop-17.1.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3f8e29fcb5b12f7fd93699f50781e31b\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:2:1-13:12
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:17:1-46:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa124e365607444af6eb83063f3b5507\transformed\play-services-measurement-sdk-23.0.0\AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa3f2950e4a3583f0c6373bedc86eb69\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:17:1-32:12
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\bf7aa0080bcbee5218eb4b9e6d57ffb1\transformed\play-services-fido-20.1.0\AndroidManifest.xml:2:1-10:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.1.0-beta11] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\47d3bb3f1a28888d2515d377064bb77b\transformed\ads-adservices-java-1.1.0-beta11\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\fe9518039348993dc82f4652a1f195d2\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.3] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\cf30aa2fa71beab3368f39d0241083d8\transformed\datastore-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.3] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\7122402b950056caac453a06c0c883c6\transformed\datastore-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.3] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aba28e12fa7b49013c6c479084683e7c\transformed\datastore-preferences-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\033e01136c072c160fbce5c05fccb12f\transformed\core-ktx-1.13.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\415f7b86a728e7fde6ae175adb9660b2\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\a27a69893b607391dcdb4829faccb163\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\9339a718b903f912790c9d456ca7c63e\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\71e488ed9c8a095272c8c43b826a27d0\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\836beb9fbbddcd736a04e0989fe6697a\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\a6ceb8f8103df1363e05e3ce7a1ca8a7\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\45f285bde6928bf1f18a3a0c6749d0d1\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\05b37f22d255b31279723d46fe9c0ad4\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\a67b3717a67a3acdaf9b85a32cba5ccf\transformed\browser-1.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2cd4aefe99f54a7e4e6deb68cd4c6e4c\transformed\play-services-stats-17.0.2\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b5de19d3be08909cc9afedf6d9859190\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\56beb50b062266e6bbe57845f4d755fd\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\28feaad4f258ebc6cf495e2933f1dba8\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\bdebe288dbe5ab1554086997f42f8337\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c3f0f34ec23e596c6969aeab49075757\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0ee40b077312575553bc988a6ff2ef81\transformed\core-1.13.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\8f08e600eacf2b1bb1977c98a33a3b9a\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\015af0f7ad712a7b0f107bfac3d50e24\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3d247805d906b012165e880d43f0942e\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\20af1d0eae031a9d5bee8ab48dcd4877\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\fbb21acd3ceb9febc89419f0fdb4bd4e\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\74f4fbad18f91f9df24d50ca5ee494cb\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\45d77025a75adca17879740e0d68606d\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c75ff667d6417df9b714e32773b4a098\transformed\firebase-installations-interop-17.1.1\AndroidManifest.xml:15:1-19:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\832caca436af9ff3691dea3fddd33fc0\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\670432c88b4c405b0ea7e528657c422b\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2e3b27a351c0b3acc77deb7aaf058466\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:17:1-25:12
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\356250d529911adb799866bb0b8f2a90\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\af553002963f41f6aa9cfbbd71319a25\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:17:1-30:12
+MERGED from [com.google.android.gms:play-services-measurement-base:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2ac5c157f321832c0417c892c2117ba2\transformed\play-services-measurement-base-23.0.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-basement:18.5.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c3ca3e77fd930df2bf7cfd15e30e014c\transformed\play-services-basement-18.5.0\AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\782b546eb261165d36216cb482840724\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.9.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\bb37d2993617d7a9e4807e59412abd18\transformed\activity-1.9.0\AndroidManifest.xml:17:1-22:12
+MERGED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d9d5bdee8d99d736d028d1449fa26211\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:2:1-27:12
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aba64f5f427471d797833291fbe037c1\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:15:1-31:12
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\31c2623b561cc0fbf906c375ec632529\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:15:1-37:12
+MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f8ecf9f37e0e49989210661454dd9fef\transformed\firebase-encoders-json-18.0.0\AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f7ea99346ddd218b66f908bc37dc7df1\transformed\transport-runtime-3.1.9\AndroidManifest.xml:15:1-41:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b823bf16a7b103fead32d7bbf453c1aa\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\981997c3a14793d75cf8147eecab62cc\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e642648ec5ffc706fcc899d41c137161\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\67225f0686bfab7765cad206940b70a8\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f57137060ba320c208ed08eb0c224543\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-components:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ea4d792968a757554489d504e2f4c24d\transformed\firebase-components-19.0.0\AndroidManifest.xml:15:1-20:12
+MERGED from [com.google.android.datatransport:transport-api:3.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b46745f4253a5c15b08152d2f77b0cf8\transformed\transport-api-3.1.0\AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\6b13e35aed507e35bbf933743d0981cf\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\5fabb337db0cd34066a7770b09020282\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d6f1391d0f74fb0cc0b3c73a283931a2\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0227ffad39e60272ecf334acae1ed11d\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\7b0d26a6ed7f4a15c51479338e36e9f2\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\7f38fca47746e78cd85f6ea2723ce24f\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\47b215d2476ba8fc32e903b75c4bf425\transformed\googleid-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\bbd84640848eddc7b33c5d9623813514\transformed\grpc-android-1.62.2\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\89c81017f78a30ed7f33d64fa1c58fdf\transformed\protolite-well-known-types-18.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\64b62b3126999b059cb9d291ed627b33\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\81897cfe904794712b696a47f3234d7d\transformed\core-common-2.0.3\AndroidManifest.xml:2:1-21:12
+	package
+		INJECTED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:5:5-66
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f1f4b81e533fbdea8777e4e9dc753e29\transformed\play-services-maps-19.0.0\AndroidManifest.xml:24:5-67
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f1f4b81e533fbdea8777e4e9dc753e29\transformed\play-services-maps-19.0.0\AndroidManifest.xml:24:5-67
+MERGED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-firestore:26.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e4d876dbb003d53265b3eba32668bf44\transformed\firebase-firestore-26.0.0\AndroidManifest.xml:11:5-67
+MERGED from [com.google.firebase:firebase-firestore:26.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e4d876dbb003d53265b3eba32668bf44\transformed\firebase-firestore-26.0.0\AndroidManifest.xml:11:5-67
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:22:5-67
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:22:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\115f1c7d5584cb37c166a04ec7a2dd8d\transformed\recaptcha-18.6.1\AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\115f1c7d5584cb37c166a04ec7a2dd8d\transformed\recaptcha-18.6.1\AndroidManifest.xml:7:5-67
+MERGED from [com.google.firebase:firebase-installations:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ae5dadd8af5d24dbb9b125f3b6a3ead3\transformed\firebase-installations-19.0.0\AndroidManifest.xml:8:5-67
+MERGED from [com.google.firebase:firebase-installations:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ae5dadd8af5d24dbb9b125f3b6a3ead3\transformed\firebase-installations-19.0.0\AndroidManifest.xml:8:5-67
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3f8e29fcb5b12f7fd93699f50781e31b\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:8:5-67
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3f8e29fcb5b12f7fd93699f50781e31b\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:8:5-67
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa3f2950e4a3583f0c6373bedc86eb69\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa3f2950e4a3583f0c6373bedc86eb69\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\af553002963f41f6aa9cfbbd71319a25\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\af553002963f41f6aa9cfbbd71319a25\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\31c2623b561cc0fbf906c375ec632529\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:25:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\31c2623b561cc0fbf906c375ec632529\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:25:5-67
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:5:22-64
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:6:5-78
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:6:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:7:5-80
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:7:22-78
+uses-permission#android.permission.ACCESS_BACKGROUND_LOCATION
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:8:5-84
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:8:22-82
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:9:5-76
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:9:22-74
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:10:5-76
+MERGED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:23:5-77
+MERGED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:23:5-77
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:10:22-74
+uses-permission#android.permission.VIBRATE
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:11:5-65
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:11:22-63
+uses-permission#android.permission.SEND_SMS
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:12:5-66
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:12:22-64
+uses-permission#android.permission.READ_PHONE_STATE
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:13:5-74
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:13:22-72
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:14:5-78
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:14:22-75
+uses-feature#android.hardware.telephony
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:17:5-19:35
+MERGED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d9d5bdee8d99d736d028d1449fa26211\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:20:5-22:36
+MERGED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d9d5bdee8d99d736d028d1449fa26211\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:20:5-22:36
+	android:required
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:19:9-33
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:18:9-50
+application
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:21:5-80:19
+INJECTED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:21:5-80:19
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\be0c62982b4683289c67557c8ce8226c\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\be0c62982b4683289c67557c8ce8226c\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0e6f09d7e800257f6dfc1d8067568e35\transformed\constraintlayout-2.2.0\AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0e6f09d7e800257f6dfc1d8067568e35\transformed\constraintlayout-2.2.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c748b32cfdbbf63b3dfb674653d187c8\transformed\play-services-location-21.3.0\AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c748b32cfdbbf63b3dfb674653d187c8\transformed\play-services-location-21.3.0\AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f1f4b81e533fbdea8777e4e9dc753e29\transformed\play-services-maps-19.0.0\AndroidManifest.xml:36:5-42:19
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f1f4b81e533fbdea8777e4e9dc753e29\transformed\play-services-maps-19.0.0\AndroidManifest.xml:36:5-42:19
+MERGED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\621506cdbe681c580e0ae4b117ce5c20\transformed\play-services-base-18.3.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\621506cdbe681c580e0ae4b117ce5c20\transformed\play-services-base-18.3.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-firestore:26.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e4d876dbb003d53265b3eba32668bf44\transformed\firebase-firestore-26.0.0\AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-firestore:26.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e4d876dbb003d53265b3eba32668bf44\transformed\firebase-firestore-26.0.0\AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:28:5-64:19
+MERGED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:28:5-64:19
+MERGED from [com.google.firebase:firebase-analytics:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\027eeda65600e158f659fa2e1854b8b3\transformed\firebase-analytics-23.0.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.firebase:firebase-analytics:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\027eeda65600e158f659fa2e1854b8b3\transformed\firebase-analytics-23.0.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:29:5-37:19
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:29:5-37:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:23:5-42:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:23:5-42:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3249bb8cf1c8885c2ceee8951b6d83cc\transformed\play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3249bb8cf1c8885c2ceee8951b6d83cc\transformed\play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e5fd907266f53559ab869fcb55f370c9\transformed\integrity-1.3.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e5fd907266f53559ab869fcb55f370c9\transformed\integrity-1.3.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\60b47e64e038a5c4917293305e2282a8\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:23:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\60b47e64e038a5c4917293305e2282a8\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:23:5-20
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0256cd0040a91f9f3510125b94f44a9d\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0256cd0040a91f9f3510125b94f44a9d\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-installations:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ae5dadd8af5d24dbb9b125f3b6a3ead3\transformed\firebase-installations-19.0.0\AndroidManifest.xml:11:5-22:19
+MERGED from [com.google.firebase:firebase-installations:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ae5dadd8af5d24dbb9b125f3b6a3ead3\transformed\firebase-installations-19.0.0\AndroidManifest.xml:11:5-22:19
+MERGED from [com.google.firebase:firebase-common:22.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c40b8c7d3d6a43cb4097e2781eb1298b\transformed\firebase-common-22.0.0\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:22.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c40b8c7d3d6a43cb4097e2781eb1298b\transformed\firebase-common-22.0.0\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2c03f57b66209cabef52aa970cafdae6\transformed\firebase-iid-interop-17.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2c03f57b66209cabef52aa970cafdae6\transformed\firebase-iid-interop-17.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:28:5-44:19
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:28:5-44:19
+MERGED from [com.google.android.gms:play-services-measurement-sdk:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa124e365607444af6eb83063f3b5507\transformed\play-services-measurement-sdk-23.0.0\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-measurement-sdk:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa124e365607444af6eb83063f3b5507\transformed\play-services-measurement-sdk-23.0.0\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa3f2950e4a3583f0c6373bedc86eb69\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:29:5-30:19
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa3f2950e4a3583f0c6373bedc86eb69\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:29:5-30:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\bf7aa0080bcbee5218eb4b9e6d57ffb1\transformed\play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\bf7aa0080bcbee5218eb4b9e6d57ffb1\transformed\play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\fe9518039348993dc82f4652a1f195d2\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\fe9518039348993dc82f4652a1f195d2\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\a27a69893b607391dcdb4829faccb163\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\a27a69893b607391dcdb4829faccb163\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2cd4aefe99f54a7e4e6deb68cd4c6e4c\transformed\play-services-stats-17.0.2\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2cd4aefe99f54a7e4e6deb68cd4c6e4c\transformed\play-services-stats-17.0.2\AndroidManifest.xml:7:5-20
+MERGED from [androidx.core:core:1.13.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0ee40b077312575553bc988a6ff2ef81\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0ee40b077312575553bc988a6ff2ef81\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3d247805d906b012165e880d43f0942e\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3d247805d906b012165e880d43f0942e\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\670432c88b4c405b0ea7e528657c422b\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\670432c88b4c405b0ea7e528657c422b\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2e3b27a351c0b3acc77deb7aaf058466\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2e3b27a351c0b3acc77deb7aaf058466\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:22:5-23:19
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\356250d529911adb799866bb0b8f2a90\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\356250d529911adb799866bb0b8f2a90\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:25:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2ac5c157f321832c0417c892c2117ba2\transformed\play-services-measurement-base-23.0.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-measurement-base:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2ac5c157f321832c0417c892c2117ba2\transformed\play-services-measurement-base-23.0.0\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.5.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c3ca3e77fd930df2bf7cfd15e30e014c\transformed\play-services-basement-18.5.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.5.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c3ca3e77fd930df2bf7cfd15e30e014c\transformed\play-services-basement-18.5.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aba64f5f427471d797833291fbe037c1\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:21:5-29:19
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aba64f5f427471d797833291fbe037c1\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:21:5-29:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\31c2623b561cc0fbf906c375ec632529\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:27:5-35:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\31c2623b561cc0fbf906c375ec632529\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:27:5-35:19
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f7ea99346ddd218b66f908bc37dc7df1\transformed\transport-runtime-3.1.9\AndroidManifest.xml:25:5-39:19
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f7ea99346ddd218b66f908bc37dc7df1\transformed\transport-runtime-3.1.9\AndroidManifest.xml:25:5-39:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e642648ec5ffc706fcc899d41c137161\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e642648ec5ffc706fcc899d41c137161\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\5fabb337db0cd34066a7770b09020282\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\5fabb337db0cd34066a7770b09020282\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\81897cfe904794712b696a47f3234d7d\transformed\core-common-2.0.3\AndroidManifest.xml:11:5-19:19
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\81897cfe904794712b696a47f3234d7d\transformed\core-common-2.0.3\AndroidManifest.xml:11:5-19:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0ee40b077312575553bc988a6ff2ef81\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:26:9-35
+	android:label
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:24:9-41
+	android:roundIcon
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:25:9-54
+	android:icon
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:23:9-43
+	android:allowBackup
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:22:9-35
+	android:theme
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:27:9-47
+uses-library#androidx.core
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:29:9-79
+	android:required
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:29:52-76
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:29:23-51
+meta-data#com.google.android.geo.API_KEY
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:32:9-34:70
+	android:value
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:34:13-68
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:33:13-58
+activity#com.example.safewalk_.LoginActivity
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:36:9-43:20
+	android:exported
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:38:13-36
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:37:13-42
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:39:13-42:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:40:17-68
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:40:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:41:17-76
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:41:27-74
+activity#com.example.safewalk_.SignUpActivity
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:46:9-76
+	android:exported
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:46:50-74
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:46:19-49
+activity#com.example.safewalk_.MainActivity
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:49:9-84
+	android:exported
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:49:58-82
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:49:19-47
+activity#com.example.safewalk_.StartWalk
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:50:9-84
+	android:exported
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:50:58-82
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:50:19-44
+activity#com.example.safewalk_.ActiveWalkActivity
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:51:9-84
+	android:exported
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:51:58-82
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:51:19-53
+activity#com.example.safewalk_.SafeArrivalActivity
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:52:9-84
+	android:exported
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:52:58-82
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:52:19-54
+activity#com.example.safewalk_.WalkHistoryActivity
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:53:9-84
+	android:exported
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:53:58-82
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:53:19-54
+activity#com.example.safewalk_.UserMapActivity
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:54:9-53
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:54:19-50
+activity#com.example.safewalk_.ManageGuardiansActivity
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:57:9-86
+	android:exported
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:57:60-84
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:57:19-58
+activity#com.example.safewalk_.GuardianPickerActivity
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:58:9-86
+	android:exported
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:58:60-84
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:58:19-57
+activity#com.example.safewalk_.GuardianMapActivity
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:59:9-86
+	android:exported
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:59:60-84
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:59:19-54
+activity#com.example.safewalk_.GuardianAlertActivity
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:60:9-86
+	android:exported
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:60:60-84
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:60:19-56
+activity#com.example.safewalk_.ProfileActivity
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:63:9-77
+	android:exported
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:63:51-75
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:63:19-50
+activity#com.example.safewalk_.NotificationsActivity
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:65:9-83
+	android:exported
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:65:57-81
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:65:19-56
+activity#com.example.safewalk_.SosAlertActivity
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:68:9-71:46
+	android:launchMode
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:71:13-43
+	android:exported
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:70:13-37
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:69:13-45
+service#com.example.safewalk_.SafeWalkMessagingService
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:73:9-79:19
+	android:exported
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:75:13-37
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:74:13-53
+intent-filter#action:name:com.google.firebase.MESSAGING_EVENT
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:76:13-78:29
+action#com.google.firebase.MESSAGING_EVENT
+ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:77:17-78
+	android:name
+		ADDED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml:77:25-75
+uses-sdk
+INJECTED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\be0c62982b4683289c67557c8ce8226c\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\be0c62982b4683289c67557c8ce8226c\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0e6f09d7e800257f6dfc1d8067568e35\transformed\constraintlayout-2.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0e6f09d7e800257f6dfc1d8067568e35\transformed\constraintlayout-2.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d495068e0260a2a91296677573859205\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d495068e0260a2a91296677573859205\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\561063d8b21386d08b28f197a2f6ecff\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\561063d8b21386d08b28f197a2f6ecff\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c748b32cfdbbf63b3dfb674653d187c8\transformed\play-services-location-21.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c748b32cfdbbf63b3dfb674653d187c8\transformed\play-services-location-21.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f1f4b81e533fbdea8777e4e9dc753e29\transformed\play-services-maps-19.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f1f4b81e533fbdea8777e4e9dc753e29\transformed\play-services-maps-19.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\621506cdbe681c580e0ae4b117ce5c20\transformed\play-services-base-18.3.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\621506cdbe681c580e0ae4b117ce5c20\transformed\play-services-base-18.3.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:21:5-23:151
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\06c6e6a00e373d0dd4fe160cddf41016\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\06c6e6a00e373d0dd4fe160cddf41016\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-firestore:26.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e4d876dbb003d53265b3eba32668bf44\transformed\firebase-firestore-26.0.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-firestore:26.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e4d876dbb003d53265b3eba32668bf44\transformed\firebase-firestore-26.0.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-analytics:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\027eeda65600e158f659fa2e1854b8b3\transformed\firebase-analytics-23.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-analytics:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\027eeda65600e158f659fa2e1854b8b3\transformed\firebase-analytics-23.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\393bea4b8ec1e7af96a8ffc4b398d319\transformed\credentials-1.2.0-rc01\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\393bea4b8ec1e7af96a8ffc4b398d319\transformed\credentials-1.2.0-rc01\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:21:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3249bb8cf1c8885c2ceee8951b6d83cc\transformed\play-services-auth-20.7.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3249bb8cf1c8885c2ceee8951b6d83cc\transformed\play-services-auth-20.7.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\fe873500c8a07c722891021fdff66d39\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\fe873500c8a07c722891021fdff66d39\transformed\play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\115f1c7d5584cb37c166a04ec7a2dd8d\transformed\recaptcha-18.6.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\115f1c7d5584cb37c166a04ec7a2dd8d\transformed\recaptcha-18.6.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e5fd907266f53559ab869fcb55f370c9\transformed\integrity-1.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e5fd907266f53559ab869fcb55f370c9\transformed\integrity-1.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\60b47e64e038a5c4917293305e2282a8\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\60b47e64e038a5c4917293305e2282a8\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0256cd0040a91f9f3510125b94f44a9d\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0256cd0040a91f9f3510125b94f44a9d\transformed\firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-installations:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ae5dadd8af5d24dbb9b125f3b6a3ead3\transformed\firebase-installations-19.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-installations:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ae5dadd8af5d24dbb9b125f3b6a3ead3\transformed\firebase-installations-19.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:22.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c40b8c7d3d6a43cb4097e2781eb1298b\transformed\firebase-common-22.0.0\AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:22.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c40b8c7d3d6a43cb4097e2781eb1298b\transformed\firebase-common-22.0.0\AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2c03f57b66209cabef52aa970cafdae6\transformed\firebase-iid-interop-17.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-iid-interop:17.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2c03f57b66209cabef52aa970cafdae6\transformed\firebase-iid-interop-17.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3f8e29fcb5b12f7fd93699f50781e31b\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3f8e29fcb5b12f7fd93699f50781e31b\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa124e365607444af6eb83063f3b5507\transformed\play-services-measurement-sdk-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa124e365607444af6eb83063f3b5507\transformed\play-services-measurement-sdk-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa3f2950e4a3583f0c6373bedc86eb69\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa3f2950e4a3583f0c6373bedc86eb69\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\bf7aa0080bcbee5218eb4b9e6d57ffb1\transformed\play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\bf7aa0080bcbee5218eb4b9e6d57ffb1\transformed\play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.1.0-beta11] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\47d3bb3f1a28888d2515d377064bb77b\transformed\ads-adservices-java-1.1.0-beta11\AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices-java:1.1.0-beta11] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\47d3bb3f1a28888d2515d377064bb77b\transformed\ads-adservices-java-1.1.0-beta11\AndroidManifest.xml:5:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\fe9518039348993dc82f4652a1f195d2\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:20:5-44
+MERGED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\fe9518039348993dc82f4652a1f195d2\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.3] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\cf30aa2fa71beab3368f39d0241083d8\transformed\datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.3] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\cf30aa2fa71beab3368f39d0241083d8\transformed\datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.3] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\7122402b950056caac453a06c0c883c6\transformed\datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.3] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\7122402b950056caac453a06c0c883c6\transformed\datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.3] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aba28e12fa7b49013c6c479084683e7c\transformed\datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.3] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aba28e12fa7b49013c6c479084683e7c\transformed\datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\033e01136c072c160fbce5c05fccb12f\transformed\core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\033e01136c072c160fbce5c05fccb12f\transformed\core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\415f7b86a728e7fde6ae175adb9660b2\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\415f7b86a728e7fde6ae175adb9660b2\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\a27a69893b607391dcdb4829faccb163\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\a27a69893b607391dcdb4829faccb163\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\9339a718b903f912790c9d456ca7c63e\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\9339a718b903f912790c9d456ca7c63e\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\71e488ed9c8a095272c8c43b826a27d0\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\71e488ed9c8a095272c8c43b826a27d0\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\836beb9fbbddcd736a04e0989fe6697a\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\836beb9fbbddcd736a04e0989fe6697a\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\a6ceb8f8103df1363e05e3ce7a1ca8a7\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\a6ceb8f8103df1363e05e3ce7a1ca8a7\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\45f285bde6928bf1f18a3a0c6749d0d1\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\45f285bde6928bf1f18a3a0c6749d0d1\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\05b37f22d255b31279723d46fe9c0ad4\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\05b37f22d255b31279723d46fe9c0ad4\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\a67b3717a67a3acdaf9b85a32cba5ccf\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\a67b3717a67a3acdaf9b85a32cba5ccf\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2cd4aefe99f54a7e4e6deb68cd4c6e4c\transformed\play-services-stats-17.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-stats:17.0.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2cd4aefe99f54a7e4e6deb68cd4c6e4c\transformed\play-services-stats-17.0.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b5de19d3be08909cc9afedf6d9859190\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b5de19d3be08909cc9afedf6d9859190\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\56beb50b062266e6bbe57845f4d755fd\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\56beb50b062266e6bbe57845f4d755fd\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\28feaad4f258ebc6cf495e2933f1dba8\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\28feaad4f258ebc6cf495e2933f1dba8\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\bdebe288dbe5ab1554086997f42f8337\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\bdebe288dbe5ab1554086997f42f8337\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c3f0f34ec23e596c6969aeab49075757\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c3f0f34ec23e596c6969aeab49075757\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0ee40b077312575553bc988a6ff2ef81\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0ee40b077312575553bc988a6ff2ef81\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\8f08e600eacf2b1bb1977c98a33a3b9a\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\8f08e600eacf2b1bb1977c98a33a3b9a\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\015af0f7ad712a7b0f107bfac3d50e24\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\015af0f7ad712a7b0f107bfac3d50e24\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3d247805d906b012165e880d43f0942e\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3d247805d906b012165e880d43f0942e\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\20af1d0eae031a9d5bee8ab48dcd4877\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\20af1d0eae031a9d5bee8ab48dcd4877\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\fbb21acd3ceb9febc89419f0fdb4bd4e\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\fbb21acd3ceb9febc89419f0fdb4bd4e\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\74f4fbad18f91f9df24d50ca5ee494cb\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\74f4fbad18f91f9df24d50ca5ee494cb\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\45d77025a75adca17879740e0d68606d\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\45d77025a75adca17879740e0d68606d\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c75ff667d6417df9b714e32773b4a098\transformed\firebase-installations-interop-17.1.1\AndroidManifest.xml:17:5-44
+MERGED from [com.google.firebase:firebase-installations-interop:17.1.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c75ff667d6417df9b714e32773b4a098\transformed\firebase-installations-interop-17.1.1\AndroidManifest.xml:17:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\832caca436af9ff3691dea3fddd33fc0\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\832caca436af9ff3691dea3fddd33fc0\transformed\play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\670432c88b4c405b0ea7e528657c422b\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\670432c88b4c405b0ea7e528657c422b\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2e3b27a351c0b3acc77deb7aaf058466\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-measurement-connector:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2e3b27a351c0b3acc77deb7aaf058466\transformed\firebase-measurement-connector-19.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\356250d529911adb799866bb0b8f2a90\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\356250d529911adb799866bb0b8f2a90\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\af553002963f41f6aa9cfbbd71319a25\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\af553002963f41f6aa9cfbbd71319a25\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2ac5c157f321832c0417c892c2117ba2\transformed\play-services-measurement-base-23.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-measurement-base:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\2ac5c157f321832c0417c892c2117ba2\transformed\play-services-measurement-base-23.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.5.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c3ca3e77fd930df2bf7cfd15e30e014c\transformed\play-services-basement-18.5.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.5.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c3ca3e77fd930df2bf7cfd15e30e014c\transformed\play-services-basement-18.5.0\AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\782b546eb261165d36216cb482840724\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\782b546eb261165d36216cb482840724\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.9.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\bb37d2993617d7a9e4807e59412abd18\transformed\activity-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\bb37d2993617d7a9e4807e59412abd18\transformed\activity-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d9d5bdee8d99d736d028d1449fa26211\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:5:5-7:41
+MERGED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d9d5bdee8d99d736d028d1449fa26211\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aba64f5f427471d797833291fbe037c1\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aba64f5f427471d797833291fbe037c1\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\31c2623b561cc0fbf906c375ec632529\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\31c2623b561cc0fbf906c375ec632529\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f8ecf9f37e0e49989210661454dd9fef\transformed\firebase-encoders-json-18.0.0\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f8ecf9f37e0e49989210661454dd9fef\transformed\firebase-encoders-json-18.0.0\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f7ea99346ddd218b66f908bc37dc7df1\transformed\transport-runtime-3.1.9\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f7ea99346ddd218b66f908bc37dc7df1\transformed\transport-runtime-3.1.9\AndroidManifest.xml:18:5-20:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b823bf16a7b103fead32d7bbf453c1aa\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b823bf16a7b103fead32d7bbf453c1aa\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\981997c3a14793d75cf8147eecab62cc\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\981997c3a14793d75cf8147eecab62cc\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e642648ec5ffc706fcc899d41c137161\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e642648ec5ffc706fcc899d41c137161\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\67225f0686bfab7765cad206940b70a8\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\67225f0686bfab7765cad206940b70a8\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f57137060ba320c208ed08eb0c224543\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f57137060ba320c208ed08eb0c224543\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-components:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ea4d792968a757554489d504e2f4c24d\transformed\firebase-components-19.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ea4d792968a757554489d504e2f4c24d\transformed\firebase-components-19.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.android.datatransport:transport-api:3.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b46745f4253a5c15b08152d2f77b0cf8\transformed\transport-api-3.1.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.android.datatransport:transport-api:3.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b46745f4253a5c15b08152d2f77b0cf8\transformed\transport-api-3.1.0\AndroidManifest.xml:18:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\6b13e35aed507e35bbf933743d0981cf\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\6b13e35aed507e35bbf933743d0981cf\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\5fabb337db0cd34066a7770b09020282\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\5fabb337db0cd34066a7770b09020282\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d6f1391d0f74fb0cc0b3c73a283931a2\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d6f1391d0f74fb0cc0b3c73a283931a2\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0227ffad39e60272ecf334acae1ed11d\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0227ffad39e60272ecf334acae1ed11d\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\7b0d26a6ed7f4a15c51479338e36e9f2\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\7b0d26a6ed7f4a15c51479338e36e9f2\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\7f38fca47746e78cd85f6ea2723ce24f\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\7f38fca47746e78cd85f6ea2723ce24f\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\47b215d2476ba8fc32e903b75c4bf425\transformed\googleid-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\47b215d2476ba8fc32e903b75c4bf425\transformed\googleid-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\bbd84640848eddc7b33c5d9623813514\transformed\grpc-android-1.62.2\AndroidManifest.xml:5:5-44
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\bbd84640848eddc7b33c5d9623813514\transformed\grpc-android-1.62.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\89c81017f78a30ed7f33d64fa1c58fdf\transformed\protolite-well-known-types-18.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\89c81017f78a30ed7f33d64fa1c58fdf\transformed\protolite-well-known-types-18.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\64b62b3126999b059cb9d291ed627b33\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\64b62b3126999b059cb9d291ed627b33\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\81897cfe904794712b696a47f3234d7d\transformed\core-common-2.0.3\AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:core-common:2.0.3] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\81897cfe904794712b696a47f3234d7d\transformed\core-common-2.0.3\AndroidManifest.xml:7:5-9:41
+	tools:overrideLibrary
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:23:9-148
+	android:targetSdkVersion
+		INJECTED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\Lhorwin Faith\AndroidStudioProjects\SafeWalk_\app\src\main\AndroidManifest.xml
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f1f4b81e533fbdea8777e4e9dc753e29\transformed\play-services-maps-19.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-firestore:26.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e4d876dbb003d53265b3eba32668bf44\transformed\firebase-firestore-26.0.0\AndroidManifest.xml:10:5-79
+MERGED from [com.google.firebase:firebase-firestore:26.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e4d876dbb003d53265b3eba32668bf44\transformed\firebase-firestore-26.0.0\AndroidManifest.xml:10:5-79
+MERGED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:22:5-79
+MERGED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\115f1c7d5584cb37c166a04ec7a2dd8d\transformed\recaptcha-18.6.1\AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\115f1c7d5584cb37c166a04ec7a2dd8d\transformed\recaptcha-18.6.1\AndroidManifest.xml:8:5-79
+MERGED from [com.google.firebase:firebase-installations:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ae5dadd8af5d24dbb9b125f3b6a3ead3\transformed\firebase-installations-19.0.0\AndroidManifest.xml:7:5-79
+MERGED from [com.google.firebase:firebase-installations:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ae5dadd8af5d24dbb9b125f3b6a3ead3\transformed\firebase-installations-19.0.0\AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3f8e29fcb5b12f7fd93699f50781e31b\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3f8e29fcb5b12f7fd93699f50781e31b\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa3f2950e4a3583f0c6373bedc86eb69\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa3f2950e4a3583f0c6373bedc86eb69\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\af553002963f41f6aa9cfbbd71319a25\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\af553002963f41f6aa9cfbbd71319a25\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\31c2623b561cc0fbf906c375ec632529\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\31c2623b561cc0fbf906c375ec632529\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:24:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f7ea99346ddd218b66f908bc37dc7df1\transformed\transport-runtime-3.1.9\AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f7ea99346ddd218b66f908bc37dc7df1\transformed\transport-runtime-3.1.9\AndroidManifest.xml:22:5-79
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\bbd84640848eddc7b33c5d9623813514\transformed\grpc-android-1.62.2\AndroidManifest.xml:7:5-79
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\bbd84640848eddc7b33c5d9623813514\transformed\grpc-android-1.62.2\AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f1f4b81e533fbdea8777e4e9dc753e29\transformed\play-services-maps-19.0.0\AndroidManifest.xml:23:22-76
+uses-feature#0x00020000
+ADDED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f1f4b81e533fbdea8777e4e9dc753e29\transformed\play-services-maps-19.0.0\AndroidManifest.xml:26:5-28:35
+	android:glEsVersion
+		ADDED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f1f4b81e533fbdea8777e4e9dc753e29\transformed\play-services-maps-19.0.0\AndroidManifest.xml:27:9-41
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f1f4b81e533fbdea8777e4e9dc753e29\transformed\play-services-maps-19.0.0\AndroidManifest.xml:28:9-32
+queries
+ADDED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f1f4b81e533fbdea8777e4e9dc753e29\transformed\play-services-maps-19.0.0\AndroidManifest.xml:30:5-34:15
+package#com.google.android.apps.maps
+ADDED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f1f4b81e533fbdea8777e4e9dc753e29\transformed\play-services-maps-19.0.0\AndroidManifest.xml:33:9-64
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f1f4b81e533fbdea8777e4e9dc753e29\transformed\play-services-maps-19.0.0\AndroidManifest.xml:33:18-61
+uses-library#org.apache.http.legacy
+ADDED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f1f4b81e533fbdea8777e4e9dc753e29\transformed\play-services-maps-19.0.0\AndroidManifest.xml:39:9-41:40
+	android:required
+		ADDED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f1f4b81e533fbdea8777e4e9dc753e29\transformed\play-services-maps-19.0.0\AndroidManifest.xml:41:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-maps:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f1f4b81e533fbdea8777e4e9dc753e29\transformed\play-services-maps-19.0.0\AndroidManifest.xml:40:13-50
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\621506cdbe681c580e0ae4b117ce5c20\transformed\play-services-base-18.3.0\AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\621506cdbe681c580e0ae4b117ce5c20\transformed\play-services-base-18.3.0\AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\621506cdbe681c580e0ae4b117ce5c20\transformed\play-services-base-18.3.0\AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\621506cdbe681c580e0ae4b117ce5c20\transformed\play-services-base-18.3.0\AndroidManifest.xml:20:19-85
+activity#com.google.firebase.auth.internal.GenericIdpActivity
+ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:29:9-46:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:31:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:33:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:32:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:34:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:30:13-80
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:genericidp
+ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:35:13-45:29
+action#android.intent.action.VIEW
+ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:36:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:38:17-76
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:38:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:39:17-78
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:39:27-75
+data
+ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:41:17-44:51
+	android:path
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:43:21-37
+	android:host
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:42:21-49
+	android:scheme
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:44:21-48
+activity#com.google.firebase.auth.internal.RecaptchaActivity
+ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:47:9-64:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:49:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:51:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:50:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:52:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:48:13-79
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:recaptcha
+ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:53:13-63:29
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-firestore:26.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e4d876dbb003d53265b3eba32668bf44\transformed\firebase-firestore-26.0.0\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-firestore:26.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e4d876dbb003d53265b3eba32668bf44\transformed\firebase-firestore-26.0.0\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:54:9-63:19
+MERGED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:54:9-63:19
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:30:9-36:19
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:30:9-36:19
+MERGED from [com.google.firebase:firebase-installations:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ae5dadd8af5d24dbb9b125f3b6a3ead3\transformed\firebase-installations-19.0.0\AndroidManifest.xml:12:9-21:19
+MERGED from [com.google.firebase:firebase-installations:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ae5dadd8af5d24dbb9b125f3b6a3ead3\transformed\firebase-installations-19.0.0\AndroidManifest.xml:12:9-21:19
+MERGED from [com.google.firebase:firebase-common:22.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c40b8c7d3d6a43cb4097e2781eb1298b\transformed\firebase-common-22.0.0\AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:22.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c40b8c7d3d6a43cb4097e2781eb1298b\transformed\firebase-common-22.0.0\AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aba64f5f427471d797833291fbe037c1\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:22:9-28:19
+MERGED from [com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aba64f5f427471d797833291fbe037c1\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:22:9-28:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:68:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:22.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c40b8c7d3d6a43cb4097e2781eb1298b\transformed\firebase-common-22.0.0\AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:22.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c40b8c7d3d6a43cb4097e2781eb1298b\transformed\firebase-common-22.0.0\AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:67:13-84
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:69:13-71:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:71:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\b852d571eb3113dad86854fde62843dd\transformed\firebase-auth-24.0.0\AndroidManifest.xml:70:17-109
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar
+ADDED from [com.google.firebase:firebase-firestore:26.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e4d876dbb003d53265b3eba32668bf44\transformed\firebase-firestore-26.0.0\AndroidManifest.xml:17:13-19:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:26.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e4d876dbb003d53265b3eba32668bf44\transformed\firebase-firestore-26.0.0\AndroidManifest.xml:19:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:26.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e4d876dbb003d53265b3eba32668bf44\transformed\firebase-firestore-26.0.0\AndroidManifest.xml:18:17-122
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar
+ADDED from [com.google.firebase:firebase-firestore:26.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e4d876dbb003d53265b3eba32668bf44\transformed\firebase-firestore-26.0.0\AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:26.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e4d876dbb003d53265b3eba32668bf44\transformed\firebase-firestore-26.0.0\AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:26.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e4d876dbb003d53265b3eba32668bf44\transformed\firebase-firestore-26.0.0\AndroidManifest.xml:21:17-111
+uses-permission#android.permission.WAKE_LOCK
+ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:24:5-68
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3f8e29fcb5b12f7fd93699f50781e31b\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:9:5-68
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3f8e29fcb5b12f7fd93699f50781e31b\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:9:5-68
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa3f2950e4a3583f0c6373bedc86eb69\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa3f2950e4a3583f0c6373bedc86eb69\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\af553002963f41f6aa9cfbbd71319a25\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:25:5-68
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\af553002963f41f6aa9cfbbd71319a25\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:25:5-68
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:24:22-65
+uses-permission#com.google.android.c2dm.permission.RECEIVE
+ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:26:5-82
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3f8e29fcb5b12f7fd93699f50781e31b\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:11:5-82
+MERGED from [com.google.android.gms:play-services-cloud-messaging:17.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3f8e29fcb5b12f7fd93699f50781e31b\transformed\play-services-cloud-messaging-17.2.0\AndroidManifest.xml:11:5-82
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:26:22-79
+receiver#com.google.firebase.iid.FirebaseInstanceIdReceiver
+ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:29:9-40:20
+	android:exported
+		ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:31:13-36
+	android:permission
+		ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:32:13-73
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:30:13-78
+intent-filter#action:name:com.google.android.c2dm.intent.RECEIVE
+ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:33:13-35:29
+action#com.google.android.c2dm.intent.RECEIVE
+ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:34:17-81
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:34:25-78
+meta-data#com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED
+ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:37:13-39:40
+	android:value
+		ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:39:17-37
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:38:17-92
+service#com.google.firebase.messaging.FirebaseMessagingService
+ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:46:9-53:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:49:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:48:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:47:13-82
+meta-data#com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar
+ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:57:13-59:85
+	android:value
+		ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:59:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:58:17-122
+meta-data#com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar
+ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:60:13-62:85
+	android:value
+		ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:62:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-messaging:25.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ef5f621801653a68d97381ee0c64e80e\transformed\firebase-messaging-25.0.0\AndroidManifest.xml:61:17-119
+uses-permission#com.google.android.gms.permission.AD_ID
+ADDED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa3f2950e4a3583f0c6373bedc86eb69\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:27:5-79
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa3f2950e4a3583f0c6373bedc86eb69\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:27:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\356250d529911adb799866bb0b8f2a90\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-ads-identifier:18.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\356250d529911adb799866bb0b8f2a90\transformed\play-services-ads-identifier-18.0.0\AndroidManifest.xml:23:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\af553002963f41f6aa9cfbbd71319a25\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:26:5-79
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\af553002963f41f6aa9cfbbd71319a25\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:26:5-79
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:25:22-76
+uses-permission#android.permission.ACCESS_ADSERVICES_ATTRIBUTION
+ADDED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:26:5-88
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\af553002963f41f6aa9cfbbd71319a25\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:27:5-88
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\af553002963f41f6aa9cfbbd71319a25\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:27:5-88
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:26:22-85
+uses-permission#android.permission.ACCESS_ADSERVICES_AD_ID
+ADDED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:27:5-82
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\af553002963f41f6aa9cfbbd71319a25\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:28:5-82
+MERGED from [com.google.android.gms:play-services-measurement-sdk-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\af553002963f41f6aa9cfbbd71319a25\transformed\play-services-measurement-sdk-api-23.0.0\AndroidManifest.xml:28:5-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:27:22-79
+meta-data#com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar
+ADDED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:33:13-35:85
+	android:value
+		ADDED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:35:17-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement-api:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\eab0e4dfee7099ecd7e06a6ba210a76d\transformed\play-services-measurement-api-23.0.0\AndroidManifest.xml:34:17-139
+service#androidx.credentials.playservices.CredentialProviderMetadataHolder
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:28:13-60
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+meta-data#androidx.credentials.CREDENTIAL_PROVIDER_KEY
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+	android:value
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+activity#androidx.credentials.playservices.HiddenActivity
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+	android:fitsSystemWindows
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+	android:configChanges
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+	android:theme
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\574c9647bd756cbcd3cac16df5ed07ba\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3249bb8cf1c8885c2ceee8951b6d83cc\transformed\play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3249bb8cf1c8885c2ceee8951b6d83cc\transformed\play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3249bb8cf1c8885c2ceee8951b6d83cc\transformed\play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3249bb8cf1c8885c2ceee8951b6d83cc\transformed\play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3249bb8cf1c8885c2ceee8951b6d83cc\transformed\play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3249bb8cf1c8885c2ceee8951b6d83cc\transformed\play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3249bb8cf1c8885c2ceee8951b6d83cc\transformed\play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+	android:visibleToInstantApps
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3249bb8cf1c8885c2ceee8951b6d83cc\transformed\play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3249bb8cf1c8885c2ceee8951b6d83cc\transformed\play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3249bb8cf1c8885c2ceee8951b6d83cc\transformed\play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+uses-permission#com.google.android.providers.gsf.permission.READ_GSERVICES
+ADDED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\115f1c7d5584cb37c166a04ec7a2dd8d\transformed\recaptcha-18.6.1\AndroidManifest.xml:9:5-98
+	android:name
+		ADDED from [com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\115f1c7d5584cb37c166a04ec7a2dd8d\transformed\recaptcha-18.6.1\AndroidManifest.xml:9:22-95
+meta-data#com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar
+ADDED from [com.google.firebase:firebase-installations:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ae5dadd8af5d24dbb9b125f3b6a3ead3\transformed\firebase-installations-19.0.0\AndroidManifest.xml:15:13-17:85
+	android:value
+		ADDED from [com.google.firebase:firebase-installations:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ae5dadd8af5d24dbb9b125f3b6a3ead3\transformed\firebase-installations-19.0.0\AndroidManifest.xml:17:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-installations:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ae5dadd8af5d24dbb9b125f3b6a3ead3\transformed\firebase-installations-19.0.0\AndroidManifest.xml:16:17-130
+meta-data#com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar
+ADDED from [com.google.firebase:firebase-installations:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ae5dadd8af5d24dbb9b125f3b6a3ead3\transformed\firebase-installations-19.0.0\AndroidManifest.xml:18:13-20:85
+	android:value
+		ADDED from [com.google.firebase:firebase-installations:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ae5dadd8af5d24dbb9b125f3b6a3ead3\transformed\firebase-installations-19.0.0\AndroidManifest.xml:20:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-installations:19.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\ae5dadd8af5d24dbb9b125f3b6a3ead3\transformed\firebase-installations-19.0.0\AndroidManifest.xml:19:17-127
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:22.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c40b8c7d3d6a43cb4097e2781eb1298b\transformed\firebase-common-22.0.0\AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:22.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c40b8c7d3d6a43cb4097e2781eb1298b\transformed\firebase-common-22.0.0\AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:22.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c40b8c7d3d6a43cb4097e2781eb1298b\transformed\firebase-common-22.0.0\AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:22.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c40b8c7d3d6a43cb4097e2781eb1298b\transformed\firebase-common-22.0.0\AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:22.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c40b8c7d3d6a43cb4097e2781eb1298b\transformed\firebase-common-22.0.0\AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:22.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c40b8c7d3d6a43cb4097e2781eb1298b\transformed\firebase-common-22.0.0\AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:22.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c40b8c7d3d6a43cb4097e2781eb1298b\transformed\firebase-common-22.0.0\AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:22.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c40b8c7d3d6a43cb4097e2781eb1298b\transformed\firebase-common-22.0.0\AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:22.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c40b8c7d3d6a43cb4097e2781eb1298b\transformed\firebase-common-22.0.0\AndroidManifest.xml:36:17-109
+uses-permission#com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:26:5-110
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa3f2950e4a3583f0c6373bedc86eb69\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:26:5-110
+MERGED from [com.google.android.gms:play-services-measurement-impl:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aa3f2950e4a3583f0c6373bedc86eb69\transformed\play-services-measurement-impl-23.0.0\AndroidManifest.xml:26:5-110
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:26:22-107
+receiver#com.google.android.gms.measurement.AppMeasurementReceiver
+ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:29:9-33:20
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:31:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:32:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:30:13-85
+service#com.google.android.gms.measurement.AppMeasurementService
+ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:35:9-38:40
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:38:13-37
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:36:13-84
+service#com.google.android.gms.measurement.AppMeasurementJobService
+ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:39:9-43:72
+	android:enabled
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:41:13-35
+	android:exported
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:42:13-37
+	android:permission
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:43:13-69
+	android:name
+		ADDED from [com.google.android.gms:play-services-measurement:23.0.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\96e5ba5c76371bbe41bd7c5467abc565\transformed\play-services-measurement-23.0.0\AndroidManifest.xml:40:13-87
+uses-library#android.ext.adservices
+ADDED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\fe9518039348993dc82f4652a1f195d2\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\fe9518039348993dc82f4652a1f195d2\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\fe9518039348993dc82f4652a1f195d2\transformed\ads-adservices-1.1.0-beta11\AndroidManifest.xml:24:13-50
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\a27a69893b607391dcdb4829faccb163\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3d247805d906b012165e880d43f0942e\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3d247805d906b012165e880d43f0942e\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e642648ec5ffc706fcc899d41c137161\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\e642648ec5ffc706fcc899d41c137161\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\a27a69893b607391dcdb4829faccb163\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\a27a69893b607391dcdb4829faccb163\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\a27a69893b607391dcdb4829faccb163\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\a27a69893b607391dcdb4829faccb163\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\a27a69893b607391dcdb4829faccb163\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\a27a69893b607391dcdb4829faccb163\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\a27a69893b607391dcdb4829faccb163\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0ee40b077312575553bc988a6ff2ef81\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0ee40b077312575553bc988a6ff2ef81\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0ee40b077312575553bc988a6ff2ef81\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+permission#com.example.safewalk_.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0ee40b077312575553bc988a6ff2ef81\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0ee40b077312575553bc988a6ff2ef81\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0ee40b077312575553bc988a6ff2ef81\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0ee40b077312575553bc988a6ff2ef81\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0ee40b077312575553bc988a6ff2ef81\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.safewalk_.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0ee40b077312575553bc988a6ff2ef81\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\0ee40b077312575553bc988a6ff2ef81\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3d247805d906b012165e880d43f0942e\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3d247805d906b012165e880d43f0942e\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3d247805d906b012165e880d43f0942e\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.5.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c3ca3e77fd930df2bf7cfd15e30e014c\transformed\play-services-basement-18.5.0\AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.5.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c3ca3e77fd930df2bf7cfd15e30e014c\transformed\play-services-basement-18.5.0\AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.5.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\c3ca3e77fd930df2bf7cfd15e30e014c\transformed\play-services-basement-18.5.0\AndroidManifest.xml:22:13-58
+supports-screens
+ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d9d5bdee8d99d736d028d1449fa26211\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:9:5-12:40
+	android:largeScreens
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d9d5bdee8d99d736d028d1449fa26211\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:11:9-36
+	android:normalScreens
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d9d5bdee8d99d736d028d1449fa26211\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:12:9-37
+	android:anyDensity
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d9d5bdee8d99d736d028d1449fa26211\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:10:9-34
+uses-feature#android.hardware.location.network
+ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d9d5bdee8d99d736d028d1449fa26211\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:14:5-16:36
+	android:required
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d9d5bdee8d99d736d028d1449fa26211\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:16:9-33
+	android:name
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d9d5bdee8d99d736d028d1449fa26211\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:15:9-57
+uses-feature#android.hardware.location.gps
+ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d9d5bdee8d99d736d028d1449fa26211\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:17:5-19:36
+	android:required
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d9d5bdee8d99d736d028d1449fa26211\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:19:9-33
+	android:name
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d9d5bdee8d99d736d028d1449fa26211\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:18:9-53
+uses-feature#android.hardware.wifi
+ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d9d5bdee8d99d736d028d1449fa26211\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:23:5-25:36
+	android:required
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d9d5bdee8d99d736d028d1449fa26211\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:25:9-33
+	android:name
+		ADDED from [org.osmdroid:osmdroid-android:6.1.18] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\d9d5bdee8d99d736d028d1449fa26211\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:24:9-45
+meta-data#com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar
+ADDED from [com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aba64f5f427471d797833291fbe037c1\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:25:13-27:85
+	android:value
+		ADDED from [com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aba64f5f427471d797833291fbe037c1\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:27:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-datatransport:18.2.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\aba64f5f427471d797833291fbe037c1\transformed\firebase-datatransport-18.2.0\AndroidManifest.xml:26:17-115
+service#com.google.android.datatransport.runtime.backends.TransportBackendDiscovery
+ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\31c2623b561cc0fbf906c375ec632529\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:28:9-34:19
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f7ea99346ddd218b66f908bc37dc7df1\transformed\transport-runtime-3.1.9\AndroidManifest.xml:36:9-38:40
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f7ea99346ddd218b66f908bc37dc7df1\transformed\transport-runtime-3.1.9\AndroidManifest.xml:36:9-38:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\31c2623b561cc0fbf906c375ec632529\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\31c2623b561cc0fbf906c375ec632529\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:29:13-103
+meta-data#backend:com.google.android.datatransport.cct.CctBackendFactory
+ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\31c2623b561cc0fbf906c375ec632529\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:31:13-33:39
+	android:value
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\31c2623b561cc0fbf906c375ec632529\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:33:17-36
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\31c2623b561cc0fbf906c375ec632529\transformed\transport-backend-cct-3.1.9\AndroidManifest.xml:32:17-94
+service#com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService
+ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f7ea99346ddd218b66f908bc37dc7df1\transformed\transport-runtime-3.1.9\AndroidManifest.xml:26:9-30:19
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f7ea99346ddd218b66f908bc37dc7df1\transformed\transport-runtime-3.1.9\AndroidManifest.xml:28:13-37
+	android:permission
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f7ea99346ddd218b66f908bc37dc7df1\transformed\transport-runtime-3.1.9\AndroidManifest.xml:29:13-69
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f7ea99346ddd218b66f908bc37dc7df1\transformed\transport-runtime-3.1.9\AndroidManifest.xml:27:13-117
+receiver#com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver
+ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f7ea99346ddd218b66f908bc37dc7df1\transformed\transport-runtime-3.1.9\AndroidManifest.xml:32:9-34:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f7ea99346ddd218b66f908bc37dc7df1\transformed\transport-runtime-3.1.9\AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\f7ea99346ddd218b66f908bc37dc7df1\transformed\transport-runtime-3.1.9\AndroidManifest.xml:33:13-132
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\3445b8789960bdf8a29705fb2f8f3f48\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+activity#com.google.android.play.core.common.PlayCoreDialogWrapperActivity
+ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\81897cfe904794712b696a47f3234d7d\transformed\core-common-2.0.3\AndroidManifest.xml:14:9-18:65
+	android:stateNotNeeded
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\81897cfe904794712b696a47f3234d7d\transformed\core-common-2.0.3\AndroidManifest.xml:17:13-42
+	android:exported
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\81897cfe904794712b696a47f3234d7d\transformed\core-common-2.0.3\AndroidManifest.xml:16:13-37
+	android:theme
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\81897cfe904794712b696a47f3234d7d\transformed\core-common-2.0.3\AndroidManifest.xml:18:13-62
+	android:name
+		ADDED from [com.google.android.play:core-common:2.0.3] C:\Users\Lhorwin Faith\.gradle\caches\transforms-4\81897cfe904794712b696a47f3234d7d\transformed\core-common-2.0.3\AndroidManifest.xml:15:13-93

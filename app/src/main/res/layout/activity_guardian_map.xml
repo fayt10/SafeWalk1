@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F5F5F5">
+    <!--  Top info card  -->
+    <androidx.cardview.widget.CardView android:id="@+id/cardInfo" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_margin="16dp" app:cardCornerRadius="12dp" app:cardElevation="4dp" app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:background="#FFFFFF">
+            <!--  Live dot + name  -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                <View android:layout_width="10dp" android:layout_height="10dp" android:background="@drawable/circle_green" android:layout_marginEnd="8dp"/>
+                <TextView android:id="@+id/tvWalkerName" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Walker's live location" android:textSize="16sp" android:textStyle="bold" android:textColor="#1A237E"/>
+            </LinearLayout>
+            <!--  Coordinates  -->
+            <TextView android:id="@+id/tvCoords" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Waiting for location…" android:textSize="13sp" android:textColor="#616161" android:fontFamily="monospace"/>
+            <!--  Last updated  -->
+            <TextView android:id="@+id/tvLastUpdated" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:text="Updated: —" android:textSize="12sp" android:textColor="#9E9E9E"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+    <!--  Map fills the rest  -->
+    <fragment android:id="@+id/guardianMap" android:name="com.google.android.gms.maps.SupportMapFragment" android:layout_width="0dp" android:layout_height="0dp" app:layout_constraintTop_toBottomOf="@id/cardInfo" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

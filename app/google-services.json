@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "224350224216",
+    "firebase_url": "https://safewalk-775e9-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "safewalk-775e9",
+    "storage_bucket": "safewalk-775e9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:224350224216:android:caefaffebdbb3a3199ef2d",
+        "android_client_info": {
+          "package_name": "com.example.safewalk_"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqafZt_32eRGH8YY9H3ZNdsfzMu_qKPJ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,49 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return signedIn() && request.auth.uid == userId;
+    }
+
+    function isGuardian(resourceData) {
+      return signedIn()
+        && resourceData.guardianIds is list
+        && request.auth.uid in resourceData.guardianIds;
+    }
+
+    match /users/{userId} {
+      allow read: if signedIn();
+      allow update, delete: if isOwner(userId);
+      allow create: if isOwner(userId);
+
+      match /guardians/{guardianId} {
+        allow read, write: if isOwner(userId);
+      }
+    }
+
+    match /journeys/{journeyId} {
+      allow create: if signedIn() && request.resource.data.userId == request.auth.uid;
+      allow read: if signedIn()
+        && (resource.data.userId == request.auth.uid || isGuardian(resource.data));
+      allow update, delete: if signedIn() && resource.data.userId == request.auth.uid;
+    }
+
+    match /locations/{userId} {
+      allow create, update, delete: if isOwner(userId);
+      allow read: if isOwner(userId) || isGuardian(resource.data);
+    }
+
+    match /alerts/{alertId} {
+      allow create: if signedIn() && request.resource.data.userId == request.auth.uid;
+      allow read: if signedIn()
+        && (resource.data.userId == request.auth.uid || isGuardian(resource.data));
+      allow update: if signedIn()
+        && (resource.data.userId == request.auth.uid || isGuardian(resource.data));
+    }
+  }
+}

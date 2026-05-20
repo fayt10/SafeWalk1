@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="colorBackground">#FFFFFF</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="white">#FFFFFFFF</color>
+    <item name="etGuardianEmail" type="id"/>
+    <string name="app_name">SafeWalk_</string>
+    <string name="firebase_database_url" translatable="false">https://safewalk-775e9-default-rtdb.asia-southeast1.firebasedatabase.app</string>
+    <string name="gcm_defaultSenderId" translatable="false">224350224216</string>
+    <string name="google_api_key" translatable="false">AIzaSyAqafZt_32eRGH8YY9H3ZNdsfzMu_qKPJ8</string>
+    <string name="google_app_id" translatable="false">1:224350224216:android:caefaffebdbb3a3199ef2d</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAqafZt_32eRGH8YY9H3ZNdsfzMu_qKPJ8</string>
+    <string name="google_storage_bucket" translatable="false">safewalk-775e9.firebasestorage.app</string>
+    <string name="notifications">Notifications</string>
+    <string name="project_id" translatable="false">safewalk-775e9</string>
+    <style name="Base.Theme.SafeWalk_" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="HintAlwaysVisible" parent="TextAppearance.MaterialComponents.Body2">
+        <item name="android:textColor">@color/white</item>
+    </style>
+    <style name="Theme.SafeWalk_" parent="Base.Theme.SafeWalk_"/>
+    <style name="TimePickerTheme" parent="Theme.MaterialComponents.Light.Dialog">
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="android:background">@android:color/white</item>
+    </style>
+    <style name="WhiteCursorEditText" parent="Widget.MaterialComponents.TextInputEditText.OutlinedBox">
+        <item name="android:textCursorDrawable">@drawable/cursor_white</item>
+    </style>
+</resources>

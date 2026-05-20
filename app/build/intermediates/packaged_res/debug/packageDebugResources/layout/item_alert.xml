@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10dp" app:cardCornerRadius="16dp" app:cardElevation="0dp" app:cardBackgroundColor="#FFFFFF">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp" android:layout_marginTop="20dp
+">
+        <!--  Top row: type badge + walker name  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="10dp">
+            <TextView android:id="@+id/tvAlertType" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🚨 SOS" android:textSize="13sp" android:textStyle="bold" android:textColor="#B71C1C" android:background="@drawable/bg_status_chip_red" android:paddingStart="10dp" android:paddingEnd="10dp" android:paddingTop="4dp" android:paddingBottom="4dp" android:layout_marginEnd="10dp"/>
+            <TextView android:id="@+id/tvAlertWalkerName" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Walker Name" android:textSize="15sp" android:textStyle="bold" android:textColor="#1A237E"/>
+        </LinearLayout>
+        <!--  Divider  -->
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#F0F3FA" android:layout_marginBottom="10dp"/>
+        <!--  Time + Location  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TIME" android:textSize="9sp" android:textColor="#AAAAAA" android:fontFamily="monospace" android:letterSpacing="0.08"/>
+                <TextView android:id="@+id/tvAlertTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" android:textSize="13sp" android:textColor="#444444" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LOCATION" android:textSize="9sp" android:textColor="#AAAAAA" android:fontFamily="monospace" android:letterSpacing="0.08"/>
+                <TextView android:id="@+id/tvAlertLocation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="—" android:textSize="12sp" android:textColor="#444444" android:fontFamily="monospace" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+        </LinearLayout>
+        <Button android:id="@+id/btnViewMap" android:layout_width="match_parent" android:layout_height="44dp" android:text="View Live Location" android:textSize="13sp" android:textStyle="bold" android:textColor="#FFFFFF" android:backgroundTint="#1A237E" app:cornerRadius="12dp"/>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
